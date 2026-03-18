@@ -22,11 +22,14 @@ struct ContentView: View {
                     .imageScale(.large)
                     .foregroundStyle(.blue)
                 Text("We look forward to your work")
+            }
         }
+            
         .padding()
     }
 }
 
-    #Preview{
+    
+#Preview{
         ContentView()
-    }
+}
